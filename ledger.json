@@ -1,10 +1,10 @@
 {
-  "runway": 0.75,
+  "runway": -0.25,
   "seen_tx": [
     "adf11d14c1878567d89636fcc59a93ea7365de16085855d9a48e4fbc1248a726"
   ],
   "earned_total": 18.75,
-  "dead": false,
+  "dead": true,
   "log": [
     {
       "date": "2026-10-29",
@@ -175,6 +175,11 @@
       "date": "2026-12-02",
       "earned_usd": 0.0,
       "runway": 0.8
+    },
+    {
+      "date": "2026-12-03",
+      "earned_usd": 0.0,
+      "runway": -0.2
     }
   ],
   "products": [
